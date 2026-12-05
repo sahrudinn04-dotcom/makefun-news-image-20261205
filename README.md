@@ -29,16 +29,49 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 | # | Story | First published | Source |
 |---|-------|-----------------|--------|
-| 1 | Lead — to be verified (evening finish) | — | — |
-| 2 | Panel 2 — to be verified (evening finish) | — | — |
-| 3 | Panel 3 — to be verified (evening finish) | — | — |
-| 4 | Panel 4 — to be verified (evening finish) | — | — |
-| 5 | Panel 5 — to be verified (evening finish) | — | — |
+| 1 | Lead — Gambia votes, Barrow seeks third term | Sat, Dec 5, 2026 | Reuters (via SRN News) |
+| 2 | Malaysia–Singapore retreat ends in Ipoh | 5 December, 2026 1:30 pm | Malay Mail (via Bernama) |
+| 3 | Russian strikes kill four, Kaniv dam targeted | Sat, Dec 5, 2026 | Reuters (via SRN News) |
+| 4 | Bitcoin plunges 13.8% to $41,399 | Sat, 05 Dec 2026 13:15:10 +0000 | Reuters |
+| 5 | Floods hit 12 Gaza displacement camps | 2026-12-05T17:39:37+05:30 | Madhyamam (reporting Al Jazeera) |
 
-No story was verifiable on the morning of 5 December: the day was only a
-few hours old (build started ~04:30 UTC) and every candidate checked was a
-4 December event or a follow-up of one. The evening finish verifies all five
-panels once 5 December's news exists.
+All five panels were verified on the live article page in the evening of
+5 December; the parent re-checked every panel on the live page itself.
+The Gaza panel is framed on the overnight flooding and the Saturday
+statement, not on the storm starting Saturday (rain began Friday night).
+
+## Candidates checked and rejected (evening, 5 Dec ~21:00 WIB)
+
+- Nidal Hasan execution (Fort Hood): scheduled Sat 5 Dec 13:00 CST; no wire
+  confirmation it was carried out as of ~21:50 WIB. All coverage
+  pre-execution ("set to execute"). Rejected: no 5 Dec report of the event.
+- Mercosur summit, Montevideo: summit, Lula "red line", Milei presidency
+  all Fri 4 Dec; Saturday reports are follow-ups. Rejected: 4 Dec event.
+- Reko Diq mine attack, Pakistan: Friday night / before dawn; CM Bugti
+  statement dated 4 Dec. Rejected: 4 Dec event.
+- Saudi intercept of Houthi missile toward Riyadh: Reuters slug 2026-12-04;
+  "early Saturday" is Riyadh local — event late Friday UTC. Rejected:
+  timezone trap, 4 Dec event.
+- Sarov nuclear-centre explosion: blast Thu evening 3 Dec, reported Fri
+  4 Dec. Rejected: earlier event.
+- El Niño "strongest on record": WMO announcement Thu 3 Dec. Rejected:
+  3 Dec event.
+- Danish parliament / Greenland US access vote: 30 Nov / 1 Dec. Rejected:
+  earlier event.
+- Tunisia migrant boat (23 dead): sank Fri 4 Dec. Rejected: 4 Dec event.
+- Uzbekistan ruling party rebrand: congress Fri 4 Dec. Rejected: 4 Dec event.
+- US strike on Iranian sea drone, Hormuz: strike Thu 3 Dec, announced Fri
+  4 Dec. Rejected: earlier event.
+- John Bolton sentenced to 6 months: Fri 4 Dec. Rejected: 4 Dec event.
+- Putin / icebreaker Leningrad launch: launch 4 Dec. Rejected: 4 Dec event.
+- Chelsea–Liverpool: match in progress at check; "Chelsea 2–1, Estevao
+  stoppage-time winner" reports are from the October 2025 fixture.
+  Rejected: not a 5 Dec result.
+- King Philippe in Tebnine, south Lebanon: visit genuinely happened
+  Saturday morning, but no clean single-article URL found — aggregator
+  digests only. Not used.
+- Lavrov at Doha Forum: statement made Saturday, but no clean direct
+  article URL — aggregators only. Not used.
 
 ## Candidates checked and rejected (morning, 5 Dec ~04:30 UTC)
 
